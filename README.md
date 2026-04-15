@@ -29,3 +29,32 @@ user-defined functions, or structures).
    purchased item, and returned item information.
 5. A copy of the receipt will be written to `receipt.txt` in the project
    working directory.
+
+### Hello, World! (Python)
+
+A simple "Hello, World!" application written in Python.
+
+#### Prerequisites
+
+- [Python 3](https://www.python.org/downloads/) (version 3.6 or higher)
+
+#### How to Run
+
+1. Clone this repository:
+
+   ```bash
+   git clone https://github.com/Infinite3408/SimpleDemo.git
+   cd SimpleDemo
+   ```
+
+2. Run the application:
+
+   ```bash
+   python hello.py
+   ```
+
+   You should see the following output:
+
+   ```
+   Hello, World!
+   ```
